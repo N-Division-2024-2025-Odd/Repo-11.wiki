@@ -3,22 +3,23 @@ In the chocolate manufacturing industry, efficient and consistent packaging is c
 
 1.1 Question and answers.
 
-| Serial No. | Question                               | Answer           | Objective | Function | Constraint |
-|------------|----------------------------------------|------------------|-----------|----------|------------|
-| 1          | What should be the budget of machine   | 15,000           | YES       |          |            |
-| 2          | What should be the weight of machine   | 35kg             | YES       |          |            |
-| 3          | Should it be semi automatic or automatic | Fully Automatic  | YES       |          |            |
-| 4          | Ensure should it be hygenic            | Hygenic          | YES       |          |            |
-| 5          | Ensure should it be user friendly      | User friendly    | YES       |          |            |
-| 6          | Brand of a chocolate                   | Kitkat           | YES       |          |            |
-| 7          | What should be the size of packaging   | 12cm             | YES       |          |            |
-| 8          | Should it be sealed                    | Sealed           | YES       |          |            |
-| 9          | How it should be pleased               | Aesthetically pleased | YES   |          |            |
-| 10         | Quantity of chocolate                  | 2 pairs          | YES       |          |            |
-| 11         | Chocolate packed per hour              | 100 per hour     | YES       |          |            |
-| 12         | Cutting the edges of chocolate         | Yes, it should cut the edges | YES |   |            |
-| 13         | Should it be packed into a box         | Yes, it should be packed in a box | YES | |          |
-| 14         | Should it be cost effective            | Yes              |           |          |            |
+| Serial No. | Question                               | Answer                      | Objective | Function | Constraint |
+|------------|----------------------------------------|-----------------------------|-----------|----------|------------|
+| 1          | What should be the budget of machine   | 15,000                      | YES       |          |            |
+| 2          | What should be the weight of machine   | 35kg                        | YES       |          |            |
+| 3          | Should it be semi automatic or automatic| Fully Automatic             | YES       |          |            |
+| 4          | Ensure should it be hygienic           | Hygienic                   | YES       |          |            |
+| 5          | Ensure should it be user friendly      | User friendly               | YES       |          |            |
+| 6          | Brand of a chocolate                   | Kitkat                     | YES       |          |            |
+| 7          | What should be the size of packaging   | 12cm                       | YES       |          |            |
+| 8          | Should it be sealed                    | Sealed                     | YES       |          |            |
+| 9          | How it should be aesthetically pleased  | Aesthetically pleased       | YES       |          |            |
+| 10         | Quantity of chocolate                  | 2 pairs                    | YES       |          |            |
+| 11         | Chocolate packed per hour              | 100 per hour               | YES       |          |            |
+| 12         | Cutting the edges of chocolate         | Yes, it should cut the edges| YES      |          |            |
+| 13         | Should it be packed into a box         | Yes, it should be packed in a box | YES |          |            |
+| 14         | Should it be cost effective            | Yes                         |           |          |            |
+
 
 1.2 Basic Survey and requirements
 
@@ -41,7 +42,6 @@ In the chocolate manufacturing industry, efficient and consistent packaging is c
 
 
 | Sl.No. | Objectives                     |
-|--------|------------------------------  |
 | 1      | It should pack chocolates      |
 | 2      | It should not smash chocolates |
 | 3      | It should be user-friendly     |
