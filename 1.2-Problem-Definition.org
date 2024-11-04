@@ -1,7 +1,9 @@
-Need statement:
+* Need statement:
+
+
 In the chocolate manufacturing industry, efficient and consistent packaging is critical to maintain product quality, enhance shelf life, and improve visual appeal to attract customers. A chocolate wrapping machine is essential to automate and streamline the wrapping process, ensuring that each piece of chocolate is wrapped uniformly, hygienically, and at high speed, reducing labor costs and minimizing errors.
 
-1.1 Question and answers.
+** 1.1 Question and answers.
 
 | Serial No. | Question                               | Answer                      | Objective | Function | Constraint |
 |------------|----------------------------------------|-----------------------------|-----------|----------|------------|
@@ -21,7 +23,7 @@ In the chocolate manufacturing industry, efficient and consistent packaging is c
 | 14         | Should it be cost effective            | Yes                         |      YES     |          |            |
 
 
-1.2 Basic Survey and requirements
+** 1.2 Basic Survey and requirements
 
 | SL.NO | Observation from surveys                     | Requirements                                                                 |
 |-------|---------------------------------------------|-----------------------------------------------------------------------------|
@@ -38,7 +40,7 @@ In the chocolate manufacturing industry, efficient and consistent packaging is c
 
 
 
-1.3 Identifying Cleint`s Objectives.
+** 1.3 Identifying Cleint`s Objectives.
 
 
 | Sl.No. | Objectives                     |
