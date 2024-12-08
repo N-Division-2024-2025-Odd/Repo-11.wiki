@@ -1,11 +1,17 @@
  # ENGINEERING EXPLORATION
  
- ## NEED STATEMENT : PROCESSING MACHINE                                                     ## TEAM NO : 11
+**  TEAM NO : 11**
+ ** NEED STATEMENT : PROCESSING MACHINE**
 
+
+|TEAM MENTOR| NANDISH HUMBI |
  TEAM INFORMATION : 
   | Sl. No. | Name              | Roll No. | Ph No.      | Email ID                      |
-|---------|---------------------|----------|-------------|-------------------------------|
 | 1       | Chinmay Yalawatti   | 1421     | 7353348918  | 01FE24BEC258@kletech.ac.in   |
 | 2       | Shrusti Aggad       | 1464     | 9036838871  | 01FE24BEC283@kletech.ac.in   |
 | 3       | Kushal Malavade     | 1428     | 9060824999  | 01FE24BEC265@kletech.ac.in   |
 | 4       | Sakshi Kurli        | 1442     | 9019073218  | 01FE24BEC096@kletech.ac.in   |
+
+
+----
+
