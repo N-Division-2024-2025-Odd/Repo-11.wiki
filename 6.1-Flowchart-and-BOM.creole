@@ -4,7 +4,7 @@
 |---------|------------------------------------------|--------------------|----------------------|---------------------------------------------------|-----|--------------------------------|
 | 1       | Storage unit (for raw materials)         |                    | Acrylic              | Initial storage for input materials before processing | 1   |                                |
 | 2       | Conveyor belt                            |                    | Rubber               | Used for transporting materials along the system   | 2   |                                |
-| 3       | Storage unit (for processed goods)      |                    | Acrylic              | Holds processed products at the end of the conveyor | 1   |                                |
+| 3       | Storage unit (for processed goods)      |                    | Acrylic              | Holds processed products at the end of the conveyor | 1 |                                |
 | 4       | Rollers                                  |                    | Fibre                | Support and guide the conveyor belt               | 2   |                                |
 | 5       | Sensors                                  |                    |                      | Detect materials' presence on conveyor belt       | 2   |                                |
 | 6       | Storage for wrapper                      |                    | Fibre                | To wrap the chocolates                           | 1   |                                |
