@@ -1,3 +1,4 @@
+
 **2D DIAGRAM**
 
 ![WhatsApp Image 2024-12-17 at 2 43 04 PM](https://github.com/user-attachments/assets/8c9de211-a066-4c36-8b88-fb74a4869204)
@@ -7,7 +8,7 @@
 ![WhatsApp Image 2024-12-17 at 2 43 36 PM](https://github.com/user-attachments/assets/a8942b21-90e5-4da9-8b6c-2310255f8db1)
 
 
-
+6.1 3D Modeling
 **Conveyor belt holder**
 
 ![3D 1](https://github.com/user-attachments/assets/572c59ca-43b2-497d-81f1-88e68de82f2c)
@@ -85,7 +86,7 @@
 ![WhatsApp Image 2024-12-16 at 12 01 03 PM](https://github.com/user-attachments/assets/7ae1a178-6fe6-4071-bcdc-811af193f1ad)
 
 
-**FINAL CIRCUIT DIAGRAM**
+** 6.2 FINAL CIRCUIT DIAGRAM**
 
 ![Screenshot 2025-01-27 072427](https://github.com/user-attachments/assets/f16fb994-9045-415a-b6d5-05fcb857cca8)
 
