@@ -1,3 +1,8 @@
+**FLOWCHART**
+
+
+
+
 ### Mechanical Components
 
 | Sl. No. | Part Name / Drawing                      | Person Responsible | Name of the Material | Specification                                      | Qty | Fabrication Process if Needed |
