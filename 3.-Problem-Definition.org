@@ -14,11 +14,11 @@ In the chocolate manufacturing industry, efficient and consistent packaging is c
 | 5          | Ensure should it be user friendly      | User friendly               | YES       |          |            |
 | 6          | Brand of a chocolate                   | Any brand                    |       |          |      YES       |
 | 7          | What should be the size of packaging   | 12cm                       |       |          |       YES     |
-| 8          | Should it be sealed                    | Sealed                     |        |    YES      |            |
+| 8          | Should it be sealed                    | Sealed                     |        |    NO     |            |
 | 9          | How it should be aesthetically pleased  | Aesthetically pleased       | YES       |          |            |
 | 10         | Quantity of chocolate                  | 2 pairs                    |       |          |      YES       |
 | 11         | Chocolate packed per hour              | 100 per hour               |        |          |      YES      |
-| 12         | Cutting the edges of chocolate         | Yes, it should cut the edges|       |     YES     |            |
+| 12         | Twisting the edges of chocolate         | Yes, it should twist the edges|       |     YES     |            |
 | 13         | Should it be packed into a box         | Yes, it should be packed in a box |  |      YES    |            |
 | 14         | Should it be cost effective            | Yes                         |      YES     |          |            |
 
@@ -56,7 +56,7 @@ Version 2:
 The chocolate wrapping machine should be semi automatic and hygienic. It should ensure that it is user-friendly and aesthetically pleasing. The budget of the chocolate wrapping machine must be ₹20,000, and the weight of the machine must be 5 kg. The size of the packaging is 8 x 10 cm. The machine should pack 2 chocolates at once, with a capacity to pack up to 100 pieces per hour.
 
 Version 3:
-The chocolate wrapping machine should be semi automatic and hygienic. It should ensure that it is user-friendly and aesthetically pleasing. The budget of the chocolate wrapping machine must be ₹20,000, and the weight of the machine must be 5 kg. The size of the packaging is 8 x 10 cm. The machine should pack 2 chocolates at once, with a capacity to pack up to 100 pieces per hour. The chocolates must be sealed with a zigzag design on the side ends of the wrappers. Finally, all packed chocolates must be placed into boxes.
+The chocolate wrapping machine should be semi automatic and hygienic. It should ensure that it is user-friendly and aesthetically pleasing. The budget of the chocolate wrapping machine must be ₹20,000, and the weight of the machine must be 5 kg. The size of the packaging is 8 x 10 cm. The machine should pack 2 chocolates at once, with a capacity to pack up to 100 pieces per hour. The chocolates must be twisted with accurate measurements. Finally, all packed chocolates must be placed into boxes.
 
 ** Establishing functions
 1.	Store the raw chocolates
@@ -65,13 +65,9 @@ The chocolate wrapping machine should be semi automatic and hygienic. It should 
 4.	Move the chocolates to wrapping unit
 5.	Dispense the wrappers to wrapping unit
 6.	Sense the chocolates on wrappers
-7.	Wrap the chocolates with accurate measurements
-8.	Cut the side ends of chocolates
-9.	Dispense the wrapped chocolates to sealing section
-10.	Seal the wrapped chocolates
-11.	Move the chocolates to designing section
-12.	Design and label the chocolates
-13.	Dispense the chocolates to storing unit
-14.	Store the processed chocolates
+7.	Twist the chocolates with accurate measurements
+8.	Twisting the side ends of chocolates
+9.	Dispense the chocolates to storing unit
+10.	Store the processed chocolates
 
 
