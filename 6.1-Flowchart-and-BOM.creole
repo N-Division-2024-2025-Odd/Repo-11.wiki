@@ -24,11 +24,7 @@
 | 4       | 10K Ohm Resistor                        |                       | 1   |
 | 5       | USB Cable                               |                       | 1   |
 | 6       | Jumper Wires Pack (M/M)                 |                       | 4   |
-| 7       | DC Motors                                |                       | 2   |
-| 8       | Stepper Motor (5V)                      |                       | 2   |
-| 9       | LED                                     |                       | 2   |
-| 10      | Servo Motors                            |                       | 2   |
-| 11      | Diode Rectifier                         |                       | 3   |
-| 12      | Female DC Power Adapter                 |                       | 1   |
-| 13      | N-Channel MOSFET                        |                       | 3   |
-| 14      | Power Supply (12V)                      |                       | 1   |
+| 7       | DC Motors                                |                       | 5   |
+| 8       | Female DC Power Adapter                 |                       | 1   |
+| 9      | N-Channel MOSFET                        |                       | 3   |
+| 10      | Power Supply (12V)                      |                       | 1   |
