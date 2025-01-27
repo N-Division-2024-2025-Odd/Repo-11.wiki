@@ -87,5 +87,5 @@
 
 **FINAL CIRCUIT DIAGRAM**
 
-![final CD](https://github.com/user-attachments/assets/50fadbe6-6c41-4844-af21-88a7c76bc050)
+![Screenshot 2025-01-27 072427](https://github.com/user-attachments/assets/f16fb994-9045-415a-b6d5-05fcb857cca8)
 
